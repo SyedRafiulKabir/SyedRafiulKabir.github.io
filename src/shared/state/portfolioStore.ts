@@ -1,12 +1,12 @@
 import { defaultPortfolioData } from '../../content/portfolioData'
 import type { PortfolioData } from '../../types/portfolio'
 
-const PORTFOLIO_DATA_KEY = 'portfolio-data-v6'
+const PORTFOLIO_DATA_KEY = 'portfolio-data-v7'
 const AUTH_KEY = 'portfolio-auth-v1'
 
 export function loadPortfolioData(): PortfolioData {
   // Purge legacy storage versions
-  ['portfolio-data-v1', 'portfolio-data-v2', 'portfolio-data-v3', 'portfolio-data-v4', 'portfolio-data-v5'].forEach((k) => {
+  ['portfolio-data-v1', 'portfolio-data-v2', 'portfolio-data-v3', 'portfolio-data-v4', 'portfolio-data-v5', 'portfolio-data-v6'].forEach((k) => {
     if (localStorage.getItem(k)) {
       localStorage.removeItem(k)
     }
@@ -48,7 +48,7 @@ export function savePortfolioData(data: PortfolioData) {
 
 export function resetPortfolioData() {
   localStorage.removeItem(PORTFOLIO_DATA_KEY)
-  ;['portfolio-data-v1', 'portfolio-data-v2', 'portfolio-data-v3', 'portfolio-data-v4', 'portfolio-data-v5'].forEach((k) => {
+  ;['portfolio-data-v1', 'portfolio-data-v2', 'portfolio-data-v3', 'portfolio-data-v4', 'portfolio-data-v5', 'portfolio-data-v6'].forEach((k) => {
     localStorage.removeItem(k)
   })
 }

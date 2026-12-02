@@ -19,7 +19,7 @@ export const profile: Profile = {
   role: 'Software Engineer (.NET | nopCommerce | AI-DLC)',
   location: 'Dhaka, Bangladesh',
   summary:
-    'Software Engineer with 3+ years of experience engineering high-performance e-commerce platforms, enterprise CMS solutions, and scalable backend integrations in the .NET ecosystem. Core expertise in nopCommerce (4.60–4.90) plugin architecture, ERP & accounting integrations, and EPiServer/Optimizely CMS 11 platforms. A leading practitioner of AI-enabled engineering and AI-DLC (AI-Driven Software Development Life Cycle)—leveraging spec-driven development (SDD), structured codebase context, and AI workflows to accelerate product delivery, elevate code quality, and help engineering teams successfully adopt and master modern AI-DLC practices.',
+    'Software Engineer with 3+ years of experience engineering high-performance e-commerce platforms, enterprise CMS solutions, and scalable backend integrations in the .NET ecosystem. Core expertise in nopCommerce (4.60–4.90) plugin architecture, ERP & accounting integrations, and EPiServer/Optimizely CMS 11 platforms. An AI-native practitioner of AI-DLC (AI-Driven Software Development Life Cycle)—combining agentic coding workflows, Spec-Driven Development (SDD), structured codebase context, and automated Playwright QA pipelines to ship production features and security fixes significantly faster than traditional development without sacrificing architectural rigor.',
   contact: {
     email: 'mailto:rafiulkabir01.rucse@gmail.com',
     linkedin: 'https://www.linkedin.com/in/syedrafiulkabir/',

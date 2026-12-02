@@ -79,12 +79,12 @@ export function HomePage({ data }: { data: PortfolioData }) {
         <div className={styles.highlightsGrid}>
           <Card title="nopCommerce & E-Commerce Core">
             <p className={styles.cardText}>
-              Primary specialization building high-performance plugins (4.60–4.90), custom view location expanders, model factories, and ERP/Xero/Wolt integrations.
+              Main developer on AmTab Store-Merch (4.90) and enterprise plugins (4.60–4.90), building custom product designers, Linq2DB pipelines, ClosedXML exports, and ERP/Xero/Wolt integrations.
             </p>
           </Card>
-          <Card title="AI-DLC & Spec-Driven Velocity">
+          <Card title="AI-Native Velocity & Spec-Driven Dev">
             <p className={styles.cardText}>
-              Leading practitioner of AI-DLC (AI-Driven Software Development Life Cycle), guiding teams to adopt structured specifications, deep codebase context, and high-velocity workflows.
+              Shipping production features significantly faster using modern agentic AI tools, Spec-Driven Development (SDD), curated codebase context, and automated Playwright QA &amp; code-review pipelines.
             </p>
           </Card>
           <Card title="Enterprise CMS (Optimizely / EPiServer)">
@@ -114,11 +114,11 @@ export function HomePage({ data }: { data: PortfolioData }) {
               <li>Elasticsearch catalog search &amp; bulk background product sync schedulers</li>
             </ul>
           </Card>
-          <Card title="AI-DLC &amp; Spec-Driven Engineering (Team Catalyst)">
+          <Card title="AI-DLC &amp; High-Velocity Engineering">
             <ul className={styles.list}>
-              <li>Introducing &amp; scaling AI-DLC practices for teams transitioning to AI workflows</li>
-              <li>Spec-Driven Development (SDD), prompt engineering &amp; context management</li>
-              <li>AI-assisted architectural design, schema modeling &amp; code reviews</li>
+              <li>Agentic AI coding workflows &amp; Spec-Driven Development (SDD) for rapid delivery</li>
+              <li>Structured context engineering, custom skills &amp; automated code-review gates</li>
+              <li>Automated Playwright E2E QA suites &amp; AI-assisted architectural design</li>
             </ul>
           </Card>
           <Card title="Backend, CMS &amp; Cloud Infrastructure">

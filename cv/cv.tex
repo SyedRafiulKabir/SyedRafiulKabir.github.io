@@ -1,0 +1,211 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages
+\usepackage[
+    ignoreheadfoot,
+    top=1.35cm,
+    bottom=1.35cm,
+    left=1.8cm,
+    right=1.8cm,
+    footskip=1cm,
+]{geometry}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 79, 144}
+\usepackage{enumitem}
+\usepackage{fontawesome5}
+\usepackage{amsmath}
+\usepackage[
+    pdftitle={Syed Rafiul Kabir - Resume},
+    pdfauthor={Syed Rafiul Kabir},
+    colorlinks=true,
+    urlcolor=primaryColor
+]{hyperref}
+\usepackage{bookmark}
+\usepackage{lastpage}
+\usepackage{changepage}
+\usepackage{paracol}
+\usepackage{needspace}
+
+% Machine-readable PDF
+\input{glyphtounicode}
+\pdfgentounicode=1
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+
+% Formatting
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\columnsep}{0cm}
+\renewcommand\labelitemi{$\circ$}
+
+\titleformat{\section}{\needspace{4\baselineskip}\bfseries\large}{}{0pt}{}[\titlerule]
+\titlespacing{\section}{-1pt}{0.16cm}{0.08cm}
+
+% Custom environments
+\newenvironment{highlights}{\begin{itemize}[topsep=0.08cm, itemsep=0pt, leftmargin=0.5cm]}{\end{itemize}}
+\newenvironment{onecolentry}{\begin{adjustwidth}{0.2cm}{0.2cm}}{\end{adjustwidth}}
+\newenvironment{twocolentry}[2][]{\onecolentry \def\secondColumn{#2} \setcolumnwidth{\fill,4.5cm}\begin{paracol}{2}}{\switchcolumn \raggedleft \secondColumn \end{paracol}\endonecolentry}
+\newenvironment{header}{\centering\linespread{1.2}}{}
+
+\begin{document}
+
+% =========================
+% Header
+% =========================
+\begin{header}
+    \textbf{\fontsize{20pt}{20pt}\selectfont Syed Rafiul Kabir} \\
+    \textit{Software Engineer} \\
+    \vspace{0.15cm}
+    {\footnotesize
+    \faMapMarker* \, Dhaka, Bangladesh \quad | \quad
+    \faEnvelope[regular] \, \href{mailto:rafiulkabir01.rucse@gmail.com}{rafiulkabir01.rucse@gmail.com} \quad | \quad
+    \faPhone* \, +880 1959776747
+    } \\
+    \vspace{0.12cm}
+    {\footnotesize
+    \faGithub \, \href{https://github.com/SyedRafiulKabir}{SyedRafiulKabir} \quad | \quad
+    \faLinkedinIn \, \href{https://linkedin.com/in/syedrafiulkabir}{syedrafiulkabir} \quad | \quad
+    \faGlobe \, \href{https://syedrafiulkabir.github.io/}{syedrafiulkabir.github.io}
+    }\par
+\end{header}
+
+% =========================
+% Professional Summary
+% =========================
+\section{Professional Summary}
+
+Software Engineer with 3+ years of experience building scalable backend systems, enterprise CMS platforms, and e-commerce plugins in the .NET ecosystem. AI-native practitioner combining modern agentic AI tools, Spec-Driven Development (SDD), and structured codebase context with automated Playwright QA to deliver production features significantly faster without compromising architectural rigor. Core expertise in ASP.NET Core, nopCommerce (4.60--4.90), EPiServer/Optimizely CMS 11, SQL Server/Linq2DB, and complex third-party integrations (OAuth2, OData, REST).
+
+% =========================
+% Skills
+% =========================
+\section{Technical Skills}
+
+\textbf{Backend:} C\#, ASP.NET Core, ASP.NET MVC, Web API, REST APIs \\[2pt]
+\textbf{CMS \& E-commerce:} nopCommerce (4.60--4.90), EPiServer/Optimizely CMS 11, Elasticsearch \\[2pt]
+\textbf{Frontend:} Angular, AngularJS, React, Razor, Kendo UI, jQuery, HTML5, CSS3 \\[2pt]
+\textbf{Data \& Reporting:} MS SQL Server, OracleDB, Entity Framework, Linq2DB, LINQ, FluentMigrator, ClosedXML, RDLC, Query Optimization \\[2pt]
+\textbf{Integrations \& Cloud:} Xero (OAuth2), OData, Wolt API, Azure App Service, Azure DevOps CI/CD, Git, GitLab \\[2pt]
+\textbf{AI-Enabled Engineering:} Agentic AI Coding, Spec-Driven Development (SDD), Context Engineering, Automated Playwright QA, Prompt Engineering \\[2pt]
+\textbf{Architecture \& Practices:} Clean Architecture, SOLID, OOP, Repository Pattern, Agile, Code Reviews, Unit Testing
+
+% =========================
+% Experience
+% =========================
+\section{Professional Experience}
+
+\begin{twocolentry}{\textit{Oct 2025 – Present \hspace{0.3cm} Dhaka, Bangladesh}}
+\textbf{Software Engineer I} \\
+\textit{Brain Station 23 PLC}
+\end{twocolentry}
+
+\begin{highlights}
+\item Accelerate feature delivery \textbf{2--3x+} using modern agentic AI tools, \textbf{Spec-Driven Development (SDD)}, curated codebase context, and automated \textbf{Playwright QA} \& code-review workflows.
+\item Serve as \textbf{main developer} for \textbf{AmTab Store-Merch} (\texttt{Nop.Plugin.Misc.SchoolMerch}) on \textbf{nopCommerce 4.90}, architecting interactive apparel customization, multi-school storefronts, bulk imports, and ClosedXML reporting with zero core modifications.
+\item Deliver backend features and security remediations on \textbf{EPiServer/Optimizely CMS 11} (IIA), including certification integrations, access gating, XSS/CVE fixes, and async API endpoints.
+\item Design and implement integrations with \textbf{Xero Accounting (OAuth2)}, \textbf{Wolt Delivery APIs}, and ERP platforms via \textbf{OData services}.
+\item Optimize data pipelines with \textbf{Linq2DB} batch queries and SQL tuning; maintain \textbf{Azure DevOps} CI/CD pipelines across Azure App Service deployments.
+\end{highlights}
+
+\begin{twocolentry}{\textit{May 2025 – Sep 2025 \hspace{0.3cm} Dhaka, Bangladesh}}
+\textbf{Junior Software Engineer} \\
+\textit{MultiTech Systems}
+\end{twocolentry}
+
+\begin{highlights}
+\item Developed HR and Payroll modules for an ERP system using ASP.NET MVC and AngularJS.
+\item Built \textbf{RDLC reports} over Oracle DB for workforce and financial data.
+\item Optimized SQL queries and API processing to improve backend performance.
+\item Implemented error-handling and fail-safe mechanisms to improve system stability.
+\end{highlights}
+
+\begin{twocolentry}{\textit{Jun 2024 – Apr 2025 \hspace{0.3cm} Dhaka, Bangladesh}}
+\textbf{Junior Software Engineer} \\
+\textit{Global Software Architects}
+\end{twocolentry}
+
+\begin{highlights}
+\item Developed intelligent vehicle tracking applications integrating \textbf{OpenAI APIs}.
+\item Improved security and performance of FinTech modules used for financial data processing.
+\item Refactored legacy modules using .NET Core and Angular to enhance scalability and maintainability.
+\end{highlights}
+
+\begin{twocolentry}{\textit{Oct 2023 – May 2024 \hspace{0.3cm} Dhaka, Bangladesh}}
+\textbf{Junior Software Engineer} \textit{(Intern, Oct--Dec 2023)} \\
+\textit{BizzNtek Ltd.}
+\end{twocolentry}
+
+\begin{highlights}
+\item Contributed to the CRM module of a .NET Core hotel management system.
+\item Investigated and fixed defects in existing features, improving stability.
+\end{highlights}
+
+\newpage
+
+% =========================
+% Education
+% =========================
+\section{Education}
+\begin{twocolentry}{\textit{Jan 2018 – Oct 2023}}
+\textbf{University of Rajshahi} \\
+B.Sc. Engg. in Computer Science and Engineering \\
+\textit{CGPA: 3.04 / 4.00}
+\end{twocolentry}
+
+% =========================
+% Projects
+% =========================
+\section{Projects}
+
+\textbf{AmTab Store-Merch (SchoolMerch)} — Custom Apparel \& Multi-School E-Commerce \hfill \textit{Brain Station 23}
+
+\textit{Tech:} ASP.NET Core, nopCommerce 4.90, Linq2DB, MS SQL Server, Razor, MVC, ClosedXML, JavaScript, Playwright QA
+\begin{highlights}
+\item Main developer architecting \texttt{Nop.Plugin.Misc.SchoolMerch} with zero core nopCommerce modifications, enabling clean platform upgrades.
+\item Built interactive front/back PDP apparel customization (dynamic logo placement, logo limits, custom shape drawing, template filtering/restrictions, size attribute charts, and color variant fallbacks).
+\item Implemented multi-school storefront activation, banner customization, bulk school/logo imports, school-filtered Admin Orders, ClosedXML Excel exports, and School-Wise Order Reports.
+\end{highlights}
+
+\textbf{IIA Web Platform} — EPiServer/Optimizely CMS 11 \hfill \textit{Brain Station 23}
+
+\textit{Tech:} C\#, ASP.NET MVC, EPiServer/Optimizely CMS 11, MS SQL Server, Entity Framework, FluentMigrator, Azure DevOps
+\begin{highlights}
+\item Built backend features for the Institute of Internal Auditors' enterprise CMS, including certification integrations, access-control gating, and async API endpoints.
+\item Remediated security vulnerabilities (XSS, CVE package upgrades) and resolved Azure DevOps CI/CD pipeline failures within an Agile team.
+\end{highlights}
+
+\textbf{Intelisale} — nopCommerce Integration \hfill \textit{Brain Station 23}
+
+\textit{Tech:} ASP.NET Core, MVC (Razor), MS SQL Server, nopCommerce
+\begin{highlights}
+\item Engineered an omnichannel B2B integration between Intelisale and nopCommerce with real-time inventory, logistics, and personalized shipping logic.
+\item Re-engineered core services for async background calculations and adaptive sync, improving real-time data reliability and latency.
+\end{highlights}
+
+\textbf{Action Website} — nopCommerce E-commerce \hfill \textit{Brain Station 23}
+
+\textit{Tech:} ASP.NET Core, MS SQL Server, Razor, MVC, Xero OAuth2, Schneider API, Elasticsearch
+\begin{highlights}
+\item Implemented Xero OAuth2 with database token persistence and dynamic admin ``Connect'' state; integrated Elasticsearch with scheduled bulk updates.
+\item Built a Schneider Product Sync scheduler and a Monthly Order Report with automated customer identification and email delivery.
+\end{highlights}
+
+\textbf{AmTab} — Design Resource Platform \hfill \textit{Brain Station 23}
+
+\textit{Tech:} ASP.NET Core, MS SQL Server, Razor, MVC
+\begin{highlights}
+\item Architected a scalable plugin workflow for adding design resources without disrupting core logic, and optimized rendering pipelines for data-heavy assets.
+\end{highlights}
+
+\textbf{Multitex ERP} — HR \& Payroll Module \hfill \textit{MultiTech Systems}
+
+\textit{Tech:} ASP.NET MVC, AngularJS, Oracle DB, RDLC
+\begin{highlights}
+\item Developed HR and Payroll modules (multi-shift calculations, statutory compliance) and RDLC reports over Oracle DB, reducing manual processing time by $\sim$35\%.
+\end{highlights}
+
+\end{document}

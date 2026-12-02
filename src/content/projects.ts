@@ -10,6 +10,27 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: 'AmTab Store-Merch (SchoolMerch) — Custom Apparel & Multi-School E-Commerce',
+    workplace: 'Brain Station 23 PLC',
+    domainTags: ['nopCommerce 4.90', 'Lead Developer', 'Custom Product Designer'],
+    tech: [
+      'ASP.NET Core',
+      'nopCommerce 4.90',
+      'Linq2DB',
+      'MS SQL Server',
+      'Razor / MVC',
+      'ClosedXML',
+      'JavaScript / Canvas',
+      'Playwright QA',
+    ],
+    problem:
+      'AmTab needed a scalable, multi-school merchandise and custom apparel platform on nopCommerce 4.90—supporting interactive front/back product customization, bulk school onboarding, and school-level order reporting—strictly without modifying core nopCommerce source code.',
+    solution:
+      'Served as the main developer architecting Nop.Plugin.Misc.SchoolMerch with zero core modifications: built interactive front/back PDP customization (dynamic logo placement, logo limits, custom shape drawing, design template filtering and restrictions, product size attribute charts, and color variant fallbacks), multi-school storefront activation and banner customization, bulk school/logo import pipelines, and school-scoped Admin Order filtering, ClosedXML Excel exports, and School-Wise Order Reports.',
+    impact:
+      'Delivered a full-featured, production-grade custom merch platform at high velocity using AI-driven spec-first workflows and automated Playwright QA, keeping core nopCommerce upgrades clean and maintainable.',
+  },
+  {
     title: 'IIA Web Platform — EPiServer/Optimizely CMS 11',
     workplace: 'Brain Station 23 PLC',
     domainTags: ['Optimizely CMS', 'Enterprise CMS', 'Azure DevOps'],

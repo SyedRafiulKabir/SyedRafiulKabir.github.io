@@ -13,12 +13,12 @@ export const experience: ExperienceItem[] = [
     start: 'Oct 2025',
     end: 'Present',
     highlights: [
-      'Champion context-driven and spec-driven AI workflows, defining architectural specs and structured context to accelerate feature scaffolding, code reviews, and integration delivery with high precision.',
-      'Deliver backend features on an enterprise EPiServer/Optimizely CMS 11 platform, including certification integrations, access gating, accessibility enhancements, and async API endpoints.',
+      'Accelerate feature delivery 2–3x+ using modern AI tooling, agentic coding workflows, Spec-Driven Development (SDD), curated codebase context, and automated Playwright QA & code-review pipelines.',
+      'Serve as main developer for AmTab Store-Merch (Nop.Plugin.Misc.SchoolMerch) on nopCommerce 4.90, architecting interactive front/back apparel customization, multi-school storefronts, bulk import pipelines, and ClosedXML reporting with zero core modifications.',
+      'Deliver backend features and security vulnerability remediations on an enterprise EPiServer/Optimizely CMS 11 platform (IIA), including certification integrations, access gating, XSS/CVE fixes, and async API endpoints.',
       'Develop high-performance plugins for nopCommerce (4.60–4.90) powering enterprise e-commerce platforms.',
       'Design and implement integrations with Xero Accounting (OAuth2), Wolt Delivery APIs, and ERP platforms via OData services.',
-      'Improve data processing performance with batch processing pipelines and optimized SQL queries; architect modular UI and backend extensions using custom model factories and view location expanders.',
-      'Maintain CI/CD pipelines in Azure DevOps and ensure stability across Azure App Service deployments.',
+      'Improve data processing performance with Linq2DB batch pipelines and optimized SQL queries; maintain CI/CD pipelines in Azure DevOps across Azure App Service deployments.',
     ],
   },
   {
